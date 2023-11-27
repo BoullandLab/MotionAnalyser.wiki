@@ -10,7 +10,7 @@ Sounds too good to be true, right? Well, it’s not! MotionAnalyser is real and 
 
 This wiki pretends to be the ultimate guide to MotionAnalyser, but in reality it is just the beginning. We will build it progressively, and update it regularly as we add new features and functions to MotionAnalyser.
 
-So stay tuned and have fun with MotionAnalyser
+So stay tuned and have fun with MotionAnalyser!
 
 
 
